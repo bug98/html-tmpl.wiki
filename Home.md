@@ -1,13 +1,16 @@
 Welcome to the html-tmpl wiki!
 # 使い方
-
-**gulp watch**
+```
+gulp watch
+```
 スケスケスライダーなしでビルドします。
 developフォルダ内に出力されます。
-
-**gulp watch --dev**
+```
+gulp watch --dev
+```
 スケスケスライダーつきでビルドします。
 developフォルダ内に出力されます。
-
-**gulp build**
+```
+gulp build
+```
 余分なファイルなしにビルドし、htmlフォルダに出力されます。
